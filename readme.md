@@ -168,8 +168,8 @@ outputs rather than intermediate exploratory plots.
 ```text
 quick-commerce-data-analysis/
 │
-├── data/            # Raw or sampled datasets
-├── notebooks/       # Jupyter notebooks
+├── data/            # Sample dataset
+├── notebooks/       # Jupyter notebook
 ├── outputs/         # Selected visualization screenshots
 ├── README.md
 └── requirements.txt
